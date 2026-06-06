@@ -52,7 +52,7 @@ ServiceChronometreJava/
 
 1. **Cloner ou extraire** le projet :
    ```bash
-   git clone https://github.com/VOTRE_USERNAME/ServiceChronometreJava.git
+   git clone https://github.com/salmaaitzidan/Lab16.git
    # ou extraire le ZIP
    ```
 
